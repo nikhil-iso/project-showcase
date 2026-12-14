@@ -116,6 +116,11 @@ matching file in `affinity/`. Save the editable file there and export all pages
 as a PDF into `public/` using the same base name. Keep the existing filenames
 so bookmarks continue to work. Check the exported contact details, images and
 links, then commit both files and push to main for Vercel to deploy.
+If Affinity exports the resume as plain text without clickable links, run
+`python3 scripts/link-resume.py` before committing (requires `pdfplumber` and
+`pypdf>=6`). It locates the printed contact details and adds missing links.
+Update the script's targets if the contact details change.
+
 The editable files are accessible to anyone with repository access.
 
 
