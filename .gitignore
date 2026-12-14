@@ -36,3 +36,6 @@ media-dist/
 *.sw?
 .vercel
 .env*
+
+# Affinity document locks
+*.af~lock~

@@ -110,6 +110,15 @@ public/Nikhil_Patel_Projects.pdf
 ```
 
 The app currently links the CV, resume, and portfolio PDFs from the header.
+
+To update the resume or portfolio, pull the latest main branch and open the
+matching file in `affinity/`. Save the editable file there and export all pages
+as a PDF into `public/` using the same base name. Keep the existing filenames
+so bookmarks continue to work. Check the exported contact details, images and
+links, then commit both files and push to main for Vercel to deploy.
+The editable files are accessible to anyone with repository access.
+
+
 Large project media is not served from `public/`; it is uploaded to Vercel Blob
 and referenced from `src/lib/media.ts`.
 
